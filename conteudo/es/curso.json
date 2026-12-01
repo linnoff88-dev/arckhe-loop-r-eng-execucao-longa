@@ -1,7 +1,7 @@
 {
   "id": "loop-r-eng-execucao-longa-v72",
   "lang": "es",
-  "url": "https://inematds.github.io/loop-r-eng-execucao-longa-v72/es/",
+  "url": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/es/",
   "nome": "Ejecución larga",
   "sub": "Formación LOOP-R Ingeniería · curso 2",
   "volta": {
@@ -13,17 +13,17 @@
     "t": "Ejecución larga (código abierto)",
     "texto": "Templates, hook, loop headless y medición. Todo comando de las clases viene de él, en la versión del 18/10/2026.",
     "link": "Abrir la guía del kit",
-    "href": "https://inematds.github.io/execucao-longa/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-execucao-longa/guia/"
   },
-  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.2 · Formación LOOP-R Ingeniería, curso 2 de 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/es/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/inematds/execucao-longa\">kit execucao-longa en GitHub</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ · contenido abierto y gratuito · formato INEMA Learning v7.2 · Formación LOOP-R Ingeniería, curso 2 de 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/es/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-execucao-longa\">kit execucao-longa en GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
   "videos": {
     "execucao-longa-pratica": {
       "titulo": "Ejecución larga en la práctica",
       "duracao": "6 min 20 s",
-      "mp4": "https://github.com/inematds/execucao-longa-pratica/releases/download/video-v2.0.0/execucao-longa-pratica-completo-16x9.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-execucao-longa-pratica/releases/download/video-v2.0.0/execucao-longa-pratica-completo-16x9.mp4",
       "vtt": "assets/vtt/execucao-longa-pratica.vtt",
       "poster": "assets/img/execucao-longa-pratica.jpg",
-      "pagina": "https://inematds.github.io/execucao-longa-pratica/videos/"
+      "pagina": "https://linnoff88-dev.github.io/arckhe-execucao-longa-pratica/videos/"
     }
   },
   "inicio": {
