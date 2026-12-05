@@ -6,7 +6,7 @@
   "sub": "Formación LOOP-R Ingeniería · curso 2",
   "volta": {
     "t": "Área LOOP-R Ingeniería",
-    "href": "https://eventos.inema.pro/loop-r-engenharia/es/"
+    "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
     "rot": "El kit de este curso",
@@ -15,7 +15,7 @@
     "link": "Abrir la guía del kit",
     "href": "https://linnoff88-dev.github.io/arckhe-execucao-longa/guia/"
   },
-  "rodape": "ARCKHÉ · contenido abierto y gratuito · formato INEMA Learning v7.2 · Formación LOOP-R Ingeniería, curso 2 de 6 · <a href=\"https://eventos.inema.pro/loop-r-engenharia/es/\">eventos.inema.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-execucao-longa\">kit execucao-longa en GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a>",
+  "rodape": "ARCKHÉ · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · Formación LOOP-R Ingeniería, curso 2 de 6 · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.arckhé.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-execucao-longa\">kit execucao-longa en GitHub</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">arckhé.club</a>",
   "videos": {
     "execucao-longa-pratica": {
       "titulo": "Ejecución larga en la práctica",
@@ -33,7 +33,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver el área de la formación",
-      "href": "https://eventos.inema.pro/loop-r-engenharia/es/"
+      "href": "https://linnoff88-dev.github.io/arckhe-ai/"
     },
     "capa_alt": "Banco de ingeniería de noche con terminal, panel de instrumentos y un cable en lazo.",
     "numeros": [
